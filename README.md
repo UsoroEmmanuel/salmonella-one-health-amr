@@ -60,6 +60,7 @@ salmonella-one-health-amr/
 ├── requirements.txt              # Python dependencies
 └── README.md
 
+---
 
 ## How to Run Locally
 ```bash
