@@ -59,6 +59,7 @@ salmonella-one-health-amr/
 │   └── amr_cooccurrence_network.png
 ├── requirements.txt              # Python dependencies
 └── README.md
+```
 
 ---
 
@@ -68,7 +69,9 @@ git clone [https://github.com/UsoroEmmanuel/salmonella-one-health-amr.git](https
 cd salmonella-one-health-amr
 pip install -r requirements.txt
 jupyter notebook notebooks/01_amr_analysis.ipynb
+```
 
+---
 
 ## Limitations & Future Work
 * **Sampling Bias:** Public NCBI submissions are heavily skewed toward human clinical surveillance from high-income regions (11,072 human vs. 1,090 non-human isolates in this window).
